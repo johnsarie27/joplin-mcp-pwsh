@@ -24,7 +24,7 @@
     Author               = 'Justin Johns'
 
     # Copyright statement for this module
-    Copyright            = '(c) 2026 Justin Johns. All rights reserved.'
+    Copyright            = '(c) 2026 Justin Johns. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
     Description          = 'Joplin MCP server with per-notebook access control, exposing the Joplin Web Clipper API as MCP tools over stdio.'
